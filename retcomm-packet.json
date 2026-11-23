@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "final-fantasy-chronicles-final-fantasy-iv-psx",
+  "name": "Final Fantasy Chronicles - Final Fantasy IV",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "final-fantasy-chronicles-final-fantasy-iv-recomp",
+  "rom_identity": {
+    "crc32": [
+      "e3290277"
+    ],
+    "md5": [
+      "a9cb3ebbbc9759d45eeb5e5832b0d252"
+    ],
+    "sha1": [
+      "a5393f90ad01142a5c05fb2972d212fb2937a86d"
+    ],
+    "disc_serials": [
+      "SLUS-01360"
+    ],
+    "sizes": [
+      385810320
+    ],
+    "filenames": [
+      "Final Fantasy Chronicles - Final Fantasy IV (USA) (Rev 1).cue",
+      "Final Fantasy Chronicles - Final Fantasy IV (USA) (Rev 1).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "1b51d1470711a539c9ba5487c29f9ea1a02904043bae0d45270780b69214bfbc"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/final-fantasy-chronicles-final-fantasy-iv-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "final-fantasy-chronicles-final-fantasy-iv-*-windows-x64.zip",
+      "linux-x64": "final-fantasy-chronicles-final-fantasy-iv-*-linux-x64.zip",
+      "macos-arm64": "final-fantasy-chronicles-final-fantasy-iv-*-macos-arm64.zip",
+      "macos-x64": "final-fantasy-chronicles-final-fantasy-iv-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "final_fantasy_chronicles_final_fantasy_iv.exe",
+    "linux": "final_fantasy_chronicles_final_fantasy_iv",
+    "macos": "final_fantasy_chronicles_final_fantasy_iv"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/final-fantasy-chronicles-final-fantasy-iv-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
